@@ -1,0 +1,45 @@
+{
+  "width": 480,
+  "height": 360,
+  "amount": 0.4,
+  "commit": "728ff088b3ee01e6b1ee968a6388fa6c4fc56200",
+  "paintMs": 0.5,
+  "note": "OLD: captured the unsampled wall-clock tint cache default (150,150,150). NEW: content-derived deterministic tint from source B. Grammar unchanged (728ff08).",
+  "frame": {
+    "mad": 0,
+    "maxAbs": 0,
+    "hfEnergy": 7.590483532409004,
+    "mean": [166.98549189814815, 118.48267361111111, 93.71297453703704],
+    "sha256": "b52960dfab43e8a7180d7cb337cf02df68a14668094a777b1b84b69dfe79c6eb"
+  },
+  "crops": {
+    "skin": {
+      "mad": 0,
+      "maxAbs": 0,
+      "hfEnergy": 8.144699094612907,
+      "mean": [185.3974609375, 132.28200954861111, 105.26030815972223],
+      "sha256": "f241e585918e2357b504a9c1ad9b05bcaf90ecc08492c81561c0f376648bd723"
+    },
+    "garment": {
+      "mad": 0,
+      "maxAbs": 0,
+      "hfEnergy": 16.810303779990978,
+      "mean": [74.80729166666667, 54.3525390625, 43.80523003472222],
+      "sha256": "f5d7a52a9ad5000f818655ae8b98101ce1050da5fb525944345e71be5b623497"
+    },
+    "edge": {
+      "mad": 0,
+      "maxAbs": 0,
+      "hfEnergy": 16.764191670069398,
+      "mean": [116.2533203125, 85.653125, 69.89228515625],
+      "sha256": "95e2fdb8c5acacf2736e2ff2711c1f11005aa9102e8408924d7e95be578d873d"
+    },
+    "tonal": {
+      "mad": 0,
+      "maxAbs": 0,
+      "hfEnergy": 7.486199979583485,
+      "mean": [194.46875, 138.6056640625, 109.27197265625],
+      "sha256": "7a679a17693b02b02e7ff900a2eb5abb83421aa23e9e0f9b2db51f56b34c4363"
+    }
+  }
+}
